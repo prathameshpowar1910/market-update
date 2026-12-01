@@ -2651,5 +2651,12 @@
     "definition": "A condition where prices for goods and services remain resistant to falling, despite central bank interest rate hikes or slowing growth.",
     "category": "macro",
     "added_date": "2026-11-26"
+  },
+  {
+    "term": "White Marubozu",
+    "slug": "white-marubozu",
+    "definition": "A candlestick chart pattern featuring a long body with no wicks, indicating relentless buying pressure from market open to close.",
+    "category": "technical-analysis",
+    "added_date": "2026-12-01"
   }
 ]
