@@ -2658,5 +2658,12 @@
     "definition": "A candlestick chart pattern featuring a long body with no wicks, indicating relentless buying pressure from market open to close.",
     "category": "technical-analysis",
     "added_date": "2026-12-01"
+  },
+  {
+    "term": "Target Price",
+    "slug": "target-price",
+    "definition": "An analyst's projection of a security's future price, based on fundamental valuation models.",
+    "category": "valuation",
+    "added_date": "2026-12-04"
   }
 ]
