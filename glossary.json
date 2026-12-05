@@ -2665,5 +2665,26 @@
     "definition": "An analyst's projection of a security's future price, based on fundamental valuation models.",
     "category": "valuation",
     "added_date": "2026-12-04"
+  },
+  {
+    "term": "Credit Default Swap (CDS)",
+    "slug": "credit-default-swap-cds",
+    "definition": "A financial derivative that acts as insurance against default; a widening CDS price indicates rising credit risk perceptions.",
+    "category": "derivatives",
+    "added_date": "2026-12-05"
+  },
+  {
+    "term": "Qualified Institutional Placement (QIP)",
+    "slug": "qualified-institutional-placement-qip",
+    "definition": "A capital-raising tool allowing listed companies to issue equities or convertible securities to accredited institutional investors without tedious regulatory filings.",
+    "category": "market-structure",
+    "added_date": "2026-12-05"
+  },
+  {
+    "term": "Non-Farm Payrolls",
+    "slug": "non-farm-payrolls",
+    "definition": "A key monthly US economic report measuring the total number of paid workers, excluding farm workers, private household employees, and government staff.",
+    "category": "macro",
+    "added_date": "2026-12-05"
   }
 ]
