@@ -2686,5 +2686,12 @@
     "definition": "A key monthly US economic report measuring the total number of paid workers, excluding farm workers, private household employees, and government staff.",
     "category": "macro",
     "added_date": "2026-12-05"
+  },
+  {
+    "term": "Offer for Sale (OFS)",
+    "slug": "offer-for-sale-ofs",
+    "definition": "A market mechanism that allows public company promoters or major shareholders to sell their existing stake transparently via stock exchanges.",
+    "category": "market-structure",
+    "added_date": "2026-12-12"
   }
 ]
