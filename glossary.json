@@ -2693,5 +2693,12 @@
     "definition": "A market mechanism that allows public company promoters or major shareholders to sell their existing stake transparently via stock exchanges.",
     "category": "market-structure",
     "added_date": "2026-12-12"
+  },
+  {
+    "term": "Model Portfolio",
+    "slug": "model-portfolio",
+    "definition": "A sample basket of stocks created by investment analysts or brokerages to demonstrate recommended asset allocation strategies to clients.",
+    "category": "basics",
+    "added_date": "2026-12-16"
   }
 ]
