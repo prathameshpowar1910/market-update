@@ -2700,5 +2700,12 @@
     "definition": "A sample basket of stocks created by investment analysts or brokerages to demonstrate recommended asset allocation strategies to clients.",
     "category": "basics",
     "added_date": "2026-12-16"
+  },
+  {
+    "term": "Debt Outflows",
+    "slug": "debt-outflows",
+    "definition": "The movement of foreign investment money out of a country's government or corporate bond market into overseas assets.",
+    "category": "macro",
+    "added_date": "2026-12-19"
   }
 ]
