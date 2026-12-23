@@ -2707,5 +2707,19 @@
     "definition": "The movement of foreign investment money out of a country's government or corporate bond market into overseas assets.",
     "category": "macro",
     "added_date": "2026-12-19"
+  },
+  {
+    "term": "Foreign Institutional Investor (FII)",
+    "slug": "foreign-institutional-investor-fii",
+    "definition": "An investment fund or institutional entity operating outside the country in which it is investing.",
+    "category": "market-structure",
+    "added_date": "2026-12-24"
+  },
+  {
+    "term": "Bargain Buying",
+    "slug": "bargain-buying",
+    "definition": "The practice of purchasing assets that have recently fallen in price and are considered undervalued.",
+    "category": "basics",
+    "added_date": "2026-12-24"
   }
 ]
