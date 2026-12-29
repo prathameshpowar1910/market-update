@@ -2728,5 +2728,12 @@
     "definition": "The interest rate differential reflected in foreign exchange markets when a currency's forward exchange rate exceeds its immediate spot rate.",
     "category": "macro",
     "added_date": "2026-12-29"
+  },
+  {
+    "term": "Administration",
+    "slug": "administration",
+    "definition": "A formal legal procedure where an insolvent business is placed under the management of an independent administrator to restructure or sell assets.",
+    "category": "macro",
+    "added_date": "2026-12-30"
   }
 ]
