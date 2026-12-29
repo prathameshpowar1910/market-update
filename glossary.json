@@ -2721,5 +2721,12 @@
     "definition": "The practice of purchasing assets that have recently fallen in price and are considered undervalued.",
     "category": "basics",
     "added_date": "2026-12-24"
+  },
+  {
+    "term": "Forward Premium",
+    "slug": "forward-premium",
+    "definition": "The interest rate differential reflected in foreign exchange markets when a currency's forward exchange rate exceeds its immediate spot rate.",
+    "category": "macro",
+    "added_date": "2026-12-29"
   }
 ]
