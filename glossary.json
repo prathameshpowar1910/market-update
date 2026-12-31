@@ -2735,5 +2735,19 @@
     "definition": "A formal legal procedure where an insolvent business is placed under the management of an independent administrator to restructure or sell assets.",
     "category": "macro",
     "added_date": "2026-12-30"
+  },
+  {
+    "term": "SME IPO",
+    "slug": "sme-ipo",
+    "definition": "An Initial Public Offering by Small and Medium Enterprises traded on dedicated exchange platforms with tailored compliance requirements.",
+    "category": "market-structure",
+    "added_date": "2027-01-01"
+  },
+  {
+    "term": "Depository",
+    "slug": "depository",
+    "definition": "A financial institution that securely holds securities such as stocks and bonds in electronic dematerialized form.",
+    "category": "market-structure",
+    "added_date": "2027-01-01"
   }
 ]
